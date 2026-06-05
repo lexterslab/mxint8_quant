@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-mxint8"
+description = "MXINT8 fine-grained block quantization for ComfyUI diffusion models, implementing the MXINT8 format from the paper 'INT v.s. FP: A Comprehensive Study of Fine-Grained Low-bit Quantization Formats' (arXiv:2510.25602). Provides a quantize-and-save node and a loader node."
+version = "1.0.0"
+license = {file = "LICENSE"}
+classifiers = [
+"Operating System :: OS Independent",
+"Environment :: GPU :: NVIDIA CUDA",
+]
+
+[tool.comfy]
+DisplayName = "ComfyUI-MXINT8"
+Icon = ""
+includes = []
